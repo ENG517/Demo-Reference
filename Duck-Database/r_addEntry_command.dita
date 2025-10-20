@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_command__addEntry">
+
+  <title>addEntry</title>
+  <shortdesc>
+    The <cmdname>addEntry</cmdname> command is used to enter a new documentation release into the content analysis database.
+  </shortdesc>
+
+  <refbody>
+    <!-- Syntax reference: https://docs.oasis-open.org/dita/v1.0/langspec/refsyn.html -->
+    <refsyn>
+      <synph>-addEntry {nLanguage | nVersion | nOutput}</synph>
+    </refsyn>
+
+    <!--
+      Properties table: https://docs.oasis-open.org/dita/v1.0/langspec/properties.html
+      - Property tables are specific types of table with type, value, and description columns for each row
+    -->
+    <properties id="properties_qxt_3df_vt">
+
+      <!-- "PROPHEAD" of the table to establish column number and sequence -->
+      <prophead>
+        <proptypehd>Required?</proptypehd>
+        <propvaluehd>Parameter</propvaluehd>
+        <propdeschd>Description</propdeschd>
+      </prophead>
+
+      <!-- "PROPERTY" mirrors the sequencing of column items per row  -->
+      <property>
+        <proptype>Yes</proptype>
+        <propvalue>nLanguage</propvalue>
+        <propdesc>The language displayed by default</propdesc>
+      </property>
+      <property>
+        <proptype></proptype>
+        <propvalue>nVersion</propvalue>
+        <propdesc>The version of the content displayed by default</propdesc>
+      </property>
+      <property>
+        <proptype></proptype>
+        <propvalue>nOutput</propvalue>
+        <propdesc>The required delivery format</propdesc>
+      </property>
+
+    </properties>
+
+  </refbody>
+</reference>
